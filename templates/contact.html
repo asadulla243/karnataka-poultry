@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Karnataka Poultry & Eggs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- Floating background eggs -->
+  <div class="bg-eggs">
+    <span class="egg egg1"></span>
+    <span class="egg egg2"></span>
+    <span class="egg egg3"></span>
+    <span class="egg egg4"></span>
+    <span class="egg egg5"></span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-egg">🥚</span>
+      <div>
+        <h1>Karnataka Poultry <span>&</span> Eggs</h1>
+        <p>Healthy Birds • Golden Yolks</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/products">Products</a></li>
+      <li><a href="/contact" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTACT HERO -->
+  <section class="contact-hero">
+    <span class="about-badge">Get In Touch</span>
+    <h1 class="about-title">
+      Let's Talk Fresh
+      <span class="gold">Eggs & Milk</span>
+    </h1>
+    <p class="about-lead">
+      Have a question, want to place a bulk order, or just want to say hello?
+      We'd love to hear from you.
+    </p>
+  </section>
+
+  <!-- CONTACT + HEALTH INFO -->
+  <section class="contact-main">
+
+    <!-- LEFT: Imam Hussain card -->
+    <div class="contact-owner-card">
+      <div class="contact-photo">
+        <img src="{{ url_for('static', filename='images/Zakir_bhaiya01.png') }}" alt="K Imam Hussain">
+      </div>
+      <h2>K Imam Hussain</h2>
+      <p class="contact-role">Co-Owner • Operations &amp; Administration</p>
+      <p class="contact-quote">
+        "Call me anytime for orders, bulk supply, or any questions about our
+        farm. We're always happy to help."
+      </p>
+
+      <div class="contact-details">
+        <a href="tel:+919448222106" class="contact-row">
+          <span class="contact-icon">📞</span>
+          <span>
+            <small>Phone</small>
+            <strong>+91 94482 22106</strong>
+          </span>
+        </a>
+        <div class="contact-row">
+          <span class="contact-icon">📍</span>
+          <span>
+            <small>Farm Address</small>
+            <strong>Karnataka Ginning Industry &amp; Pressing Factory,<br />
+              Hagari Gajapur Road, Behind APMC, Pin 583134</strong>
+          </span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-icon">🕒</span>
+          <span>
+            <small>Farm Hours</small>
+            <strong>Open daily • 6:00 AM – 7:00 PM</strong>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Health benefits -->
+    <div class="benefits-panel">
+
+      <div class="benefit-block eggs-block">
+        <div class="benefit-header">
+          <span class="benefit-emoji">🥚</span>
+          <h3>Why Our Eggs Are Good For You</h3>
+        </div>
+        <ul class="benefit-list">
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Complete Protein</strong>
+              <p>Each egg packs 6g of high-quality protein — perfect for muscle repair and daily energy.</p>
+            </div>
+          </li>
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Rich in Vitamins &amp; Minerals</strong>
+              <p>Vitamin D, B12, choline, and selenium support brain health, bone strength, and immunity.</p>
+            </div>
+          </li>
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Golden Yolks = Extra Nutrition</strong>
+              <p>Our birds are well-fed and well-cared for, giving you deeper, nutrient-rich golden yolks.</p>
+            </div>
+          </li>
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Heart-Friendly</strong>
+              <p>Modern research shows daily egg consumption supports healthy cholesterol and heart function.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="benefit-block milk-block">
+        <div class="benefit-header">
+          <span class="benefit-emoji">🥛</span>
+          <h3>Why Our Milk Is Good For You</h3>
+        </div>
+        <ul class="benefit-list">
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Farm-Fresh &amp; Pure</strong>
+              <p>Collected fresh every morning from our own dairy farm — no preservatives, no dilution.</p>
+            </div>
+          </li>
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Calcium for Strong Bones</strong>
+              <p>One litre provides over 100% of your daily calcium needs for healthy bones and teeth.</p>
+            </div>
+          </li>
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Natural Protein &amp; Energy</strong>
+              <p>Rich in protein, vitamin D, and B-vitamins — great for growing kids and active adults.</p>
+            </div>
+          </li>
+          <li>
+            <span class="benefit-check">✔</span>
+            <div>
+              <strong>Honest Pricing</strong>
+              <p>Just ₹60 per litre — affordable, everyday nutrition for the whole family.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ORDER STRIP -->
+  <section class="order-strip">
+    <div class="order-inner">
+      <h2>Ready to order?</h2>
+      <p>Message us on WhatsApp — we'll reply fast and deliver fresh across Karnataka.</p>
+      <div class="order-buttons">
+
+        <a href="https://wa.me/919448222106?text=Hi%20Imam%20Hussain%2C%20I%27d%20like%20to%20place%20an%20order%20from%20Karnataka%20Poultry%20%26%20Eggs.%20Please%20share%20details."
+           target="_blank"
+           rel="noopener"
+           class="btn btn-whatsapp">
+          <span class="wa-icon">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M16.003 3C9.383 3 4 8.383 4 15.003c0 2.117.553 4.183 1.604 6.006L4 29l8.197-1.573a12.02 12.02 0 0 0 3.806.617h.003c6.62 0 12.003-5.383 12.003-12.003C28.009 8.383 22.626 3 16.003 3zm0 21.94h-.002a9.97 9.97 0 0 1-5.08-1.39l-.364-.216-4.865.933.976-4.742-.237-.378a9.94 9.94 0 0 1-1.523-5.144c0-5.502 4.478-9.98 9.98-9.98 2.665 0 5.17 1.04 7.055 2.927a9.92 9.92 0 0 1 2.925 7.06c0 5.503-4.478 9.98-9.965 9.98zm5.474-7.473c-.3-.15-1.774-.875-2.049-.975-.275-.1-.475-.15-.675.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.267-.467-2.414-1.49-.892-.796-1.494-1.78-1.669-2.08-.175-.3-.019-.462.131-.612.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.675-1.625-.925-2.225-.244-.584-.492-.505-.675-.514l-.575-.01c-.2 0-.525.075-.8.375s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.23 5.123 4.53.716.31 1.274.495 1.709.634.718.229 1.371.197 1.887.119.576-.086 1.774-.725 2.024-1.425.25-.7.25-1.3.175-1.425-.075-.125-.275-.2-.575-.35z"/>
+            </svg>
+          </span>
+          <span>Order on WhatsApp</span>
+        </a>
+
+        <a href="https://wa.me/919986236437?text=Hi%20Jaffrulla%2C%20I%27d%20like%20to%20place%20an%20order%20from%20Karnataka%20Poultry%20%26%20Eggs.%20Please%20share%20details."
+           target="_blank"
+           rel="noopener"
+           class="btn btn-whatsapp-outline">
+          <span class="wa-icon">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M16.003 3C9.383 3 4 8.383 4 15.003c0 2.117.553 4.183 1.604 6.006L4 29l8.197-1.573a12.02 12.02 0 0 0 3.806.617h.003c6.62 0 12.003-5.383 12.003-12.003C28.009 8.383 22.626 3 16.003 3zm0 21.94h-.002a9.97 9.97 0 0 1-5.08-1.39l-.364-.216-4.865.933.976-4.742-.237-.378a9.94 9.94 0 0 1-1.523-5.144c0-5.502 4.478-9.98 9.98-9.98 2.665 0 5.17 1.04 7.055 2.927a9.92 9.92 0 0 1 2.925 7.06c0 5.503-4.478 9.98-9.965 9.98zm5.474-7.473c-.3-.15-1.774-.875-2.049-.975-.275-.1-.475-.15-.675.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-.3-.15-1.267-.467-2.414-1.49-.892-.796-1.494-1.78-1.669-2.08-.175-.3-.019-.462.131-.612.135-.135.3-.35.45-.525.15-.175.2-.3.3-.5.1-.2.05-.375-.025-.525-.075-.15-.675-1.625-.925-2.225-.244-.584-.492-.505-.675-.514l-.575-.01c-.2 0-.525.075-.8.375s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.23 5.123 4.53.716.31 1.274.495 1.709.634.718.229 1.371.197 1.887.119.576-.086 1.774-.725 2.024-1.425.25-.7.25-1.3.175-1.425-.075-.125-.275-.2-.575-.35z"/>
+            </svg>
+          </span>
+          <span>Order on WhatsApp</span>
+        </a>
+
+      </div>
+      <p class="order-fallback">
+        Prefer a call? Dial <a href="tel:+919448222106">+91 94482 22106</a> or
+        <a href="tel:+919986236437">+91 99862 36437</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Karnataka Poultry & Eggs</h3>
+        <p class="tagline">Healthy Birds • Golden Yolks</p>
+      </div>
+      <div>
+        <h4>Owners</h4>
+        <p>K Imam Hussain</p>
+        <p>K Jaffrulla</p>
+      </div>
+      <div>
+        <h4>Farm Address</h4>
+        <p>Karnataka Ginning Industry & Pressing Factory,<br />
+           Hagari Gajapur Road, Behind APMC,<br />
+           Pin Code: 583134</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Karnataka Poultry & Eggs. All rights reserved.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

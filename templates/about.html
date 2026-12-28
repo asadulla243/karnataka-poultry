@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Karnataka Poultry & Eggs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+
+<body>
+
+    <!-- Floating background eggs -->
+    <div class="bg-eggs">
+        <span class="egg egg1"></span>
+        <span class="egg egg2"></span>
+        <span class="egg egg3"></span>
+        <span class="egg egg4"></span>
+        <span class="egg egg5"></span>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-egg">🥚</span>
+            <div>
+                <h1>Karnataka Poultry <span>&</span> Eggs</h1>
+                <p>Healthy Birds • Golden Yolks</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about" class="active">About</a></li>
+            <li><a href="/products">Products</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+        <span class="about-badge">About Us</span>
+        <h1 class="about-title">
+            A Brother's Promise,
+            <span class="gold">Farm-Fresh Every Day</span>
+        </h1>
+        <p class="about-lead">
+            Karnataka Poultry &amp; Eggs was born from a simple belief — that every family
+            deserves honest, fresh, and naturally healthy eggs. What started as a small
+            dream between two brothers has grown into a trusted local farm serving
+            homes, shops, bakeries, and hotels across Karnataka.
+        </p>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="story">
+        <div class="story-card">
+            <div class="story-icon">🌱</div>
+            <h3>Rooted in Karnataka</h3>
+            <p>
+                Our farm sits in the heart of Hagari Gajapur Road, near APMC — surrounded
+                by the people and land we love. We take pride in keeping things local,
+                honest, and fresh.
+            </p>
+        </div>
+        <div class="story-card">
+            <div class="story-icon">🕊️</div>
+            <h3>Care Over Everything</h3>
+            <p>
+                Healthy birds lay golden yolks. We put bird welfare first — clean housing,
+                balanced feed, and daily attention — because good eggs begin with good care.
+            </p>
+        </div>
+        <div class="story-card">
+            <div class="story-icon">🤝</div>
+            <h3>Built on Trust</h3>
+            <p>
+                Every delivery carries our name and our word. We're not just selling eggs —
+                we're building relationships that last generations.
+            </p>
+        </div>
+    </section>
+
+    <!-- OWNERS SECTION -->
+    <section class="owners">
+        <div class="owners-header">
+            <span class="section-tag">Meet The Founders</span>
+            <h2>Two Brothers, One Vision</h2>
+            <p>
+                Humble in nature, responsible in duty — together they run every part of the
+                farm from paperwork to supply chain.
+            </p>
+        </div>
+
+        <div class="owners-grid">
+
+            <!-- OWNER 1 -->
+            <div class="owner-card">
+                <div class="owner-photo">
+                    <!-- Replace this placeholder with: <img src="/static/images/imam.jpg" alt="K Imam Hussain"> -->
+                    <div class="owner-photo">
+                        <img src="{{ url_for('static', filename='images/Zakir_bhaiya01.png') }}" alt="K Imam Hussain">
+                    </div>
+                </div>
+                <div class="owner-info">
+                    <h3>K Imam Hussain</h3>
+                    <p class="owner-role">Co-Owner • Operations &amp; Administration</p>
+                    <p class="owner-desc">
+                        The calm, meticulous mind behind the scenes. Imam handles all the
+                        paperwork, documentation, and business formalities that keep the farm
+                        running smoothly and legally compliant. His patience and honesty are
+                        the backbone of our reputation.
+                    </p>
+                    <div class="owner-contact">
+                        <span class="contact-label">Contact</span>
+                        <a href="tel:+919448222106" class="contact-number">+91 94482 22106</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OWNER 2 -->
+            <div class="owner-card reverse">
+                <div class="owner-photo">
+                    <div class="owner-photo">
+                        <img src="{{ url_for('static', filename='images/Jaffu_bhaiya.png') }}" alt="K Imam Hussain">
+                    </div>
+                </div>
+                <div class="owner-info">
+                    <h3>K Jaffrulla</h3>
+                    <p class="owner-role">Co-Owner • Supply Chain &amp; Maintenance</p>
+                    <p class="owner-desc">
+                        The heart and hustle of the farm. Jaffrulla oversees every supply,
+                        every worker, and every detail of daily maintenance. From feed to
+                        final delivery, his hands-on leadership keeps the whole operation
+                        running like clockwork.
+                    </p>
+                    <div class="owner-contact">
+                        <span class="contact-label">Contact</span>
+                        <a href="tel:+919986236437" class="contact-number">+91 99862 36437</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- VALUES STRIP -->
+    <section class="values">
+        <div class="value-item">
+            <div class="value-icon">🥚</div>
+            <h4>Freshness First</h4>
+            <p>Collected every morning, packed the same day.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon">💛</div>
+            <h4>Golden Quality</h4>
+            <p>Rich yolks from happy, well-cared-for birds.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon">🏡</div>
+            <h4>Family Values</h4>
+            <p>Run by brothers who treat every customer like family.</p>
+        </div>
+        <div class="value-item">
+            <div class="value-icon">📦</div>
+            <h4>Reliable Supply</h4>
+            <p>Bulk orders delivered on time, every time.</p>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Want to know more or visit our farm?</h2>
+        <p>We'd love to hear from you — call us or drop by anytime.</p>
+        <a href="/contact" class="btn btn-primary">Reach Out</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>Karnataka Poultry & Eggs</h3>
+                <p class="tagline">Healthy Birds • Golden Yolks</p>
+            </div>
+            <div>
+                <h4>Owners</h4>
+                <p>K Imam Hussain</p>
+                <p>K Jaffrulla</p>
+            </div>
+            <div>
+                <h4>Farm Address</h4>
+                <p>Karnataka Ginning Industry & Pressing Factory,<br />
+                    Hagari Gajapur Road, Behind APMC,<br />
+                    Pin Code: 583134</p>
+            </div>
+        </div>
+        <p class="copyright">© 2025 Karnataka Poultry & Eggs. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>

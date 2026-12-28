@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karnataka Poultry & Eggs | Healthy Birds • Golden Yolks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- Floating background eggs -->
+  <div class="bg-eggs">
+    <span class="egg egg1"></span>
+    <span class="egg egg2"></span>
+    <span class="egg egg3"></span>
+    <span class="egg egg4"></span>
+    <span class="egg egg5"></span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-egg">🥚</span>
+      <div>
+        <h1>Karnataka Poultry <span>&</span> Eggs</h1>
+        <p>Healthy Birds • Golden Yolks</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/" class="active">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/products">Products</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2 class="hero-title">
+        <span class="line">Farm-Fresh Eggs</span>
+        <span class="line gold">From the Heart of Karnataka</span>
+      </h2>
+      <p class="hero-sub">
+        Healthy birds, golden yolks, and daily freshness delivered straight
+        from our farm in Hagari Gajapur Road, Karnataka.
+      </p>
+      <div class="hero-buttons">
+        <a href="/products" class="btn btn-primary">View Our Eggs</a>
+        <a href="/contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+
+    <!-- Animated egg showcase -->
+    <div class="hero-scene">
+      <div class="scene-glow"></div>
+
+      <!-- Cracked hero egg -->
+      <div class="hero-egg">
+        <div class="egg-top"></div>
+        <div class="egg-bottom"></div>
+        <div class="yolk-glow"></div>
+        <div class="sunbeam"></div>
+      </div>
+
+      <!-- Floating companion eggs -->
+      <span class="float-egg fe1"></span>
+      <span class="float-egg fe2"></span>
+      <span class="float-egg fe3"></span>
+      <span class="float-egg fe4"></span>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature-card">
+      <div class="feature-icon">🥚</div>
+      <h3>Golden Yolks</h3>
+      <p>Rich, deep-yellow yolks from healthy, well-fed birds.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🐔</div>
+      <h3>Healthy Birds</h3>
+      <p>Clean housing, balanced feed, and careful daily care.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🚚</div>
+      <h3>Daily Freshness</h3>
+      <p>Eggs collected and packed fresh every single morning.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📍</div>
+      <h3>Local & Trusted</h3>
+      <p>Proudly serving Karnataka from our farm near APMC.</p>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta">
+    <h2>Looking for fresh eggs in bulk?</h2>
+    <p>We supply to shops, bakeries, hotels, and homes across Karnataka.</p>
+    <a href="/contact" class="btn btn-primary">Get in Touch</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Karnataka Poultry & Eggs</h3>
+        <p class="tagline">Healthy Birds • Golden Yolks</p>
+      </div>
+      <div>
+        <h4>Owners</h4>
+        <p>K Imam Hussain</p>
+        <p>K Jaffrulla</p>
+      </div>
+      <div>
+        <h4>Farm Address</h4>
+        <p>Karnataka Ginning Industry & Pressing Factory,<br />
+           Hagari Gajapur Road, Behind APMC,<br />
+           Pin Code: 583134</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Karnataka Poultry & Eggs. All rights reserved.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

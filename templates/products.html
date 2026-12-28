@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Karnataka Poultry & Eggs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- Floating background eggs -->
+  <div class="bg-eggs">
+    <span class="egg egg1"></span>
+    <span class="egg egg2"></span>
+    <span class="egg egg3"></span>
+    <span class="egg egg4"></span>
+    <span class="egg egg5"></span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-egg">🥚</span>
+      <div>
+        <h1>Karnataka Poultry <span>&</span> Eggs</h1>
+        <p>Healthy Birds • Golden Yolks</p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/products" class="active">Products</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PRODUCTS HERO -->
+  <section class="products-hero">
+    <span class="about-badge">What We Offer</span>
+    <h1 class="about-title">
+      Fresh From Our Farm
+      <span class="gold">To Your Table</span>
+    </h1>
+    <p class="about-lead">
+      Eggs, milk, leafy greens, and seasonal crops — all grown and cared for
+      right here in Karnataka. Honest prices, honest quality.
+    </p>
+  </section>
+
+  <!-- EGGS SECTION -->
+  <section class="product-section">
+    <div class="product-section-header">
+      <span class="section-tag">🥚 Eggs</span>
+      <h2>Golden Yolks, Every Morning</h2>
+      <p>Collected fresh daily from our healthy, well-cared-for birds.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-image egg-img-1">
+          <span class="product-badge">Best Seller</span>
+        </div>
+        <div class="product-body">
+          <h3>White Eggs</h3>
+          <p class="product-desc">
+            Fresh, clean white eggs — perfect for daily breakfast, baking, and
+            bulk kitchen use.
+          </p>
+          <div class="product-price">
+            <span class="price-tag">₹8<span class="per">/ egg</span></span>
+            <span class="price-note">₹80 / dozen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image egg-img-2">
+          <span class="product-badge gold">Premium</span>
+        </div>
+        <div class="product-body">
+          <h3>Nati / Desi Eggs</h3>
+          <p class="product-desc">
+            Country eggs with rich, deep-orange yolks — the traditional taste
+            Karnataka loves.
+          </p>
+          <div class="product-price">
+            <span class="price-tag">₹12<span class="per">/ egg</span></span>
+            <span class="price-note">₹120 / dozen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image egg-img-3">
+          <span class="product-badge green">Bulk</span>
+        </div>
+        <div class="product-body">
+          <h3>Bulk Trays (100 Eggs)</h3>
+          <p class="product-desc">
+            Ideal for shops, bakeries, hotels, and large families. Fresh stock
+            delivered on schedule.
+          </p>
+          <div class="product-price">
+            <span class="price-tag">₹700<span class="per">/ tray</span></span>
+            <span class="price-note">Wholesale rates available</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MILK SECTION -->
+  <section class="product-section alt-bg">
+    <div class="product-section-header">
+      <span class="section-tag">🥛 Dairy</span>
+      <h2>Fresh Farm Milk</h2>
+      <p>Pure, creamy milk from our local dairy farm — straight from the farm.</p>
+    </div>
+
+    <div class="milk-showcase">
+      <div class="milk-visual">
+        <div class="milk-glass">
+          <div class="milk-fill"></div>
+        </div>
+        <div class="milk-drop md1"></div>
+        <div class="milk-drop md2"></div>
+        <div class="milk-drop md3"></div>
+      </div>
+      <div class="milk-info">
+        <h3>Fresh Cow Milk</h3>
+        <p class="milk-desc">
+          Rich, fresh milk from our own dairy farm. Collected daily, handled
+          with care, and delivered fresh to your doorstep or shop.
+        </p>
+        <div class="milk-price-row">
+          <span class="milk-price">₹60<span class="per">/ litre</span></span>
+          <span class="milk-tag">Farm Fresh • Daily</span>
+        </div>
+        <ul class="milk-features">
+          <li>✅ No preservatives</li>
+          <li>✅ Collected fresh every morning</li>
+          <li>✅ Bulk supply available for shops & hotels</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAFY GREENS SECTION -->
+  <section class="product-section">
+    <div class="product-section-header">
+      <span class="section-tag">🌿 Leafy Greens</span>
+      <h2>Fresh From Our Farmland</h2>
+      <p>Grown naturally in our own fields — picked fresh for your kitchen.</p>
+    </div>
+
+    <div class="greens-grid">
+      <div class="green-card">
+        <div class="green-icon">🥬</div>
+        <h4>Palak (Spinach)</h4>
+        <p>Tender, iron-rich leaves picked fresh daily.</p>
+        <span class="green-price">₹10 – ₹15 / bundle</span>
+      </div>
+      <div class="green-card">
+        <div class="green-icon">🌿</div>
+        <h4>Coriander</h4>
+        <p>Aromatic, fresh bunches for everyday cooking.</p>
+        <span class="green-price">₹5 – ₹10 / bundle</span>
+      </div>
+      <div class="green-card">
+        <div class="green-icon">🥕</div>
+        <h4>Radish</h4>
+        <p>Crisp, fresh radish with leafy tops.</p>
+        <span class="green-price">₹15 – ₹20 / kg</span>
+      </div>
+      <div class="green-card">
+        <div class="green-icon">🌱</div>
+        <h4>Other Fresh Leaves</h4>
+        <p>Seasonal greens grown naturally in our fields.</p>
+        <span class="green-price">Ask for daily rates</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FARM CROPS SECTION -->
+  <section class="product-section alt-bg">
+    <div class="product-section-header">
+      <span class="section-tag">🌾 Farm Crops</span>
+      <h2>Seasonal Crops & More</h2>
+      <p>Freshly grown in our farmland — contact Imam Hussain for availability.</p>
+    </div>
+
+    <div class="crops-grid">
+      <div class="crop-item">
+        <span class="crop-emoji">🧅</span>
+        <h4>Onion</h4>
+        <p>Fresh farm-grown onions</p>
+      </div>
+      <div class="crop-item">
+        <span class="crop-emoji">🍃</span>
+        <h4>Pan Leaves</h4>
+        <p>Fresh betel leaves</p>
+      </div>
+      <div class="crop-item">
+        <span class="crop-emoji">🌸</span>
+        <h4>Flowers</h4>
+        <p>Seasonal fresh flowers</p>
+      </div>
+      <div class="crop-item">
+        <span class="crop-emoji">🥒</span>
+        <h4>Seasonal Veggies</h4>
+        <p>Fresh vegetables by season</p>
+      </div>
+    </div>
+
+    <div class="crop-contact">
+      <p>📞 For fresh crops, call <strong>Imam Hussain</strong> at
+        <a href="tel:+919448222106">+91 94482 22106</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Need fresh eggs, milk, or greens in bulk?</h2>
+    <p>We supply to shops, bakeries, hotels, and homes across Karnataka.</p>
+    <a href="/contact" class="btn btn-primary">Get in Touch</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h3>Karnataka Poultry & Eggs</h3>
+        <p class="tagline">Healthy Birds • Golden Yolks</p>
+      </div>
+      <div>
+        <h4>Owners</h4>
+        <p>K Imam Hussain</p>
+        <p>K Jaffrulla</p>
+      </div>
+      <div>
+        <h4>Farm Address</h4>
+        <p>Karnataka Ginning Industry & Pressing Factory,<br />
+           Hagari Gajapur Road, Behind APMC,<br />
+           Pin Code: 583134</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 Karnataka Poultry & Eggs. All rights reserved.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
